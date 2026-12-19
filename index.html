@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraSmile Dental Studio | Cosmetic & Implant Dentistry — Greater Noida</title>
+  <meta name="description" content="AuraSmile Dental Studio is Greater Noida's modern, pain-free cosmetic and implant dentistry clinic. Invisible aligners, laser teeth whitening, root canals, live appointment booking, and instant digital consultation pass." />
+
+  <!-- Open Graph / AI Crawler Metadata -->
+  <meta property="og:title" content="AuraSmile Dental Studio — Pain-Free Cosmetic & Implant Dentistry, Greater Noida" />
+  <meta property="og:description" content="Open Mon–Sun 9:30 AM–8:30 PM. Transparent treatment pricing, 3D digital smile scans, and instant online appointment booking." />
+  <meta property="og:type" content="website" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Crisp Medical-Luxury Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- GEO / AI Search Schema: Dentist + Offers -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "AuraSmile Dental Studio",
+    "description": "Modern pain-free dental clinic in Greater Noida specializing in invisible clear aligners, laser teeth whitening, dental implants, and single-sitting root canals.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Alpha Commercial Belt, Near Pari Chowk",
+      "addressLocality": "Greater Noida",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "201308",
+      "addressCountry": "IN"
+    },
+    "priceRange": "₹500 - ₹45,000",
+    "openingHours": "Mo-Su 09:30-20:30",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Dental Treatments",
+      "itemListElement": [
+        { "@type": "Offer", "name": "3D Digital Smile Scan & Consultation", "price": "500", "priceCurrency": "INR" },
+        { "@type": "Offer", "name": "Laser Teeth Whitening", "price": "6999", "priceCurrency": "INR" },
+        { "@type": "Offer", "name": "Invisible Clear Aligners", "price": "45000", "priceCurrency": "INR" }
+      ]
+    }
+  }
+  </script>
+
+  <!-- GEO / AI Search Schema: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does AuraSmile Dental Studio offer pain-free root canals?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We use digital rotary endodontics and gentle local anesthesia for comfortable single-sitting root canal treatments."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does a dental consultation and cleaning cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "First-time visitors booking online receive a complimentary consultation pass (₹500 waived), and ultrasonic scaling & polishing starts at ₹999."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you provide EMI options for clear aligners and implants?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. 0% no-cost EMI plans up to 12 months are available on all clear aligner packages, veneers, and dental implants."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the clinic timings?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AuraSmile Dental Studio is open daily from 9:30 AM to 8:30 PM, including Sundays for working professionals and students."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #f4f8fb; color: #0f172a; }
+    .font-display { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+    .bg-grid {
+      background-image: linear-gradient(to right, rgba(14,165,233,0.06) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(14,165,233,0.06) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    .glow-teal { box-shadow: 0 12px 35px rgba(13, 148, 136, 0.28); }
+    .glow-teal:hover { box-shadow: 0 16px 45px rgba(13, 148, 136, 0.45); }
+
+    @keyframes marqueeLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-left { display: flex; width: max-content; animation: marqueeLeft 28s linear infinite; }
+
+    @keyframes kenBurns {
+      0% { transform: scale(1) translate(0, 0); }
+      50% { transform: scale(1.07) translate(-1%, -1%); }
+      100% { transform: scale(1) translate(0, 0); }
+    }
+    .ken-burns { animation: kenBurns 18s ease-in-out infinite; }
+    .ken-burns-delay { animation: kenBurns 22s ease-in-out infinite reverse; }
+
+    .tilt-card {
+      transform-style: preserve-3d;
+      transition: transform 0.16s ease-out, border-color 0.2s ease, box-shadow 0.2s ease;
+      will-change: transform;
+    }
+    .tilt-inner { transform: translateZ(20px); }
+
+    .ba-container { position: relative; overflow: hidden; user-select: none; touch-action: none; }
+    .ba-after { position: absolute; inset: 0; overflow: hidden; }
+    .ba-handle { position: absolute; top: 0; bottom: 0; width: 3px; background: #0d9488; cursor: ew-resize; z-index: 20; }
+    .ba-knob {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      width: 48px; height: 48px; border-radius: 9999px;
+      background: #0d9488; color: #ffffff;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 18px;
+      box-shadow: 0 0 28px rgba(13, 148, 136, 0.55);
+    }
+
+    .reveal { opacity: 0; transform: translateY(24px); transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1); }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="antialiased overflow-x-hidden pb-20 md:pb-0 selection:bg-[#0d9488] selection:text-white">
+
+  <!-- Top Announcement Strip -->
+  <div class="fixed top-0 w-full z-50 bg-[#0d9488] text-white text-[10px] sm:text-xs font-bold uppercase tracking-[0.14em] text-center py-1.5 px-4">
+    Free 1st Consultation (Save ₹500) · 0% EMI on Clear Aligners · Open Sundays · Greater Noida
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="fixed top-[26px] sm:top-[28px] w-full z-40 bg-white/85 backdrop-blur-xl border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-5 py-3.5 flex items-center justify-between">
+      <a href="#" class="font-display text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+        Aura<span class="text-[#0d9488]">Smile</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-7 text-[11px] font-bold uppercase tracking-[0.15em] text-slate-600">
+        <a href="#clinic" class="hover:text-[#0d9488] transition">Technology</a>
+        <a href="#results" class="hover:text-[#0d9488] transition">Smiles</a>
+        <a href="#treatments" class="hover:text-[#0d9488] transition">Treatments</a>
+        <a href="#doctors" class="hover:text-[#0d9488] transition">Dentists</a>
+        <a href="#packages" class="hover:text-[#0d9488] transition">Pricing</a>
+        <a href="#shop" class="hover:text-[#0d9488] transition">Oral Care</a>
+        <a href="#location" class="hover:text-[#0d9488] transition">Location</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="tel:+919999999999" class="hidden sm:inline-block text-xs font-bold text-slate-700 hover:text-[#0d9488] px-2 transition">
+          +91 99999 99999
+        </a>
+        <a href="#book" class="bg-[#0d9488] text-white text-xs font-extrabold uppercase tracking-wider px-5 py-2.5 rounded-full hover:bg-[#0f766e] transition glow-teal">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CRISP MODERN HERO SECTION -->
+  <section class="relative min-h-screen flex items-center pt-36 pb-16 overflow-hidden bg-gradient-to-br from-[#0f172a] via-[#134e4a] to-[#0f172a] text-white">
+    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=2000&q=85"
+         alt="AuraSmile Modern Dental Studio"
+         class="absolute inset-0 w-full h-full object-cover opacity-35 ken-burns" />
+    <div class="absolute inset-0 bg-gradient-to-r from-[#0f172a]/95 via-[#0f172a]/75 to-[#0f172a]/35"></div>
+
+    <div class="relative max-w-7xl mx-auto px-5 grid lg:grid-cols-12 gap-12 items-center w-full">
+      <div class="lg:col-span-8">
+        <div class="inline-flex items-center gap-2.5 bg-white/10 border border-white/20 backdrop-blur-md px-4 py-1.5 rounded-full mb-6">
+          <span class="w-2 h-2 rounded-full bg-[#2dd4bf] animate-pulse"></span>
+          <span class="text-[11px] font-bold uppercase tracking-[0.18em] text-teal-100">
+            Open Today · Mon–Sun 9:30 AM – 8:30 PM
+          </span>
+        </div>
+
+        <h1 class="font-display text-5xl sm:text-6xl md:text-[5.2rem] font-extrabold leading-[1.02] tracking-tight mb-6">
+          Pain-Free Care. <br />
+          <span class="text-[#2dd4bf]">Confident</span> Smiles.
+        </h1>
+
+        <p class="text-slate-200 text-base sm:text-lg max-w-xl mb-8 leading-relaxed">
+          Greater Noida's 3D-digital dental studio combining gentle, needle-free comfort with specialist precision. Invisible aligners, laser whitening, implants, and single-sitting root canals.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#book" class="bg-[#14b8a6] text-[#042f2e] font-extrabold uppercase tracking-wider text-sm text-center px-8 py-4 rounded-full hover:bg-[#2dd4bf] transition glow-teal">
+            Book Free Consultation →
+          </a>
+          <a href="#treatments" class="border border-white/30 bg-white/10 backdrop-blur-md text-white font-bold uppercase tracking-wider text-sm text-center px-8 py-4 rounded-full hover:bg-white/20 transition">
+            Explore Treatments
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-6 max-w-lg mt-12 pt-8 border-t border-white/15">
+          <div>
+            <p class="font-display text-4xl font-extrabold text-[#2dd4bf] counter" data-target="1200">0</p>
+            <p class="text-xs uppercase tracking-wider text-slate-300">Happy Smiles</p>
+          </div>
+          <div>
+            <p class="font-display text-4xl font-extrabold text-white">4.9★</p>
+            <p class="text-xs uppercase tracking-wider text-slate-300">510+ Reviews</p>
+          </div>
+          <div>
+            <p class="font-display text-4xl font-extrabold text-white counter" data-target="12">0</p>
+            <p class="text-xs uppercase tracking-wider text-slate-300">Yrs Experience</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 hidden lg:block">
+        <div class="tilt-card bg-white text-slate-900 rounded-3xl p-7 space-y-5 shadow-2xl border border-teal-100">
+          <div class="tilt-inner space-y-5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-widest text-[#0d9488]">New Patient Offer</span>
+              <span class="text-xs bg-teal-50 text-[#0d9488] font-bold px-2.5 py-1 rounded-full">6 Slots Today</span>
+            </div>
+            <h3 class="font-display text-2xl font-extrabold leading-tight">
+              Free Consultation + Digital X-Ray Worth ₹500.
+            </h3>
+            <p class="text-sm text-slate-600">
+              Meet our MDS specialist, get a complete 3D oral checkup, and receive a transparent treatment quote—zero pressure.
+            </p>
+            <ul class="text-xs text-slate-700 font-medium space-y-2 border-y border-slate-100 py-4">
+              <li>✓ Instant live slot confirmation</li>
+              <li>✓ Digital priority pass sent via WhatsApp</li>
+              <li>✓ 0% EMI plans on aligners & implants</li>
+            </ul>
+            <a href="#book" class="block text-center bg-[#0d9488] text-white font-extrabold uppercase tracking-wider text-xs py-3.5 rounded-full hover:bg-[#0f766e] transition">
+              Claim My Free Pass
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST MARQUEE RIBBON -->
+  <div class="relative py-4 overflow-hidden bg-[#0d9488] text-white">
+    <div class="marquee-left font-display text-sm font-extrabold uppercase tracking-[0.2em]">
+      <span class="mx-6">Invisible Clear Aligners</span> •
+      <span class="mx-6">Pain-Free Single-Sitting RCT</span> •
+      <span class="mx-6">Laser Teeth Whitening</span> •
+      <span class="mx-6">Swiss Dental Implants</span> •
+      <span class="mx-6">7-Step Sterilization</span> •
+      <span class="mx-6">Invisible Clear Aligners</span> •
+      <span class="mx-6">Pain-Free Single-Sitting RCT</span> •
+      <span class="mx-6">Laser Teeth Whitening</span> •
+      <span class="mx-6">Swiss Dental Implants</span> •
+      <span class="mx-6">7-Step Sterilization</span> •
+    </div>
+  </div>
+
+  <!-- CLINIC & TECHNOLOGY GALLERY -->
+  <section id="clinic" class="py-24 bg-grid">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 reveal">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#0d9488]">Modern Dentistry</span>
+          <h2 class="font-display text-4xl md:text-5xl font-extrabold text-slate-900 mt-1 leading-none">
+            Built For Zero Anxiety
+          </h2>
+        </div>
+        <p class="text-slate-600 text-sm max-w-md">
+          Calm interiors, hospital-grade Class-B autoclaving, and digital scanners that replace messy traditional putty impressions.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+        <div class="group relative h-80 rounded-3xl overflow-hidden shadow-lg border border-slate-200">
+          <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=900&q=80"
+               alt="3D Digital Smile Scanner" class="w-full h-full object-cover ken-burns" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-white">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#2dd4bf]">Tech 01</span>
+            <h3 class="font-display text-xl font-bold mt-1">3D Smile Preview</h3>
+            <p class="text-xs text-slate-200 mt-1">Preview your final aligner results before Day 1.</p>
+          </div>
+        </div>
+
+        <div class="group relative h-80 rounded-3xl overflow-hidden shadow-lg border border-slate-200">
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=900&q=80"
+               alt="Laser Whitening Suite" class="w-full h-full object-cover ken-burns-delay" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-white">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#2dd4bf]">Tech 02</span>
+            <h3 class="font-display text-xl font-bold mt-1">Laser Whitening</h3>
+            <p class="text-xs text-slate-200 mt-1">Up to 6 shades brighter in a single 45-min visit.</p>
+          </div>
+        </div>
+
+        <div class="group relative h-80 rounded-3xl overflow-hidden shadow-lg border border-slate-200">
+          <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=900&q=80"
+               alt="Gentle Endodontics" class="w-full h-full object-cover ken-burns" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-white">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#2dd4bf]">Tech 03</span>
+            <h3 class="font-display text-xl font-bold mt-1">Painless RCT</h3>
+            <p class="text-xs text-slate-200 mt-1">Rotary precision completed comfortably in 1 sitting.</p>
+          </div>
+        </div>
+
+        <div class="group relative h-80 rounded-3xl overflow-hidden shadow-lg border border-slate-200">
+          <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=900&q=80"
+               alt="Sterilization Protocol" class="w-full h-full object-cover ken-burns-delay" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent"></div>
+          <div class="absolute bottom-0 p-6 text-white">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#2dd4bf]">Tech 04</span>
+            <h3 class="font-display text-xl font-bold mt-1">7-Step Hygiene</h3>
+            <p class="text-xs text-slate-200 mt-1">Sealed, autoclaved pouches opened right in front of you.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DRAGGABLE BEFORE / AFTER SMILE SLIDER -->
+  <section id="results" class="py-24 max-w-6xl mx-auto px-5">
+    <div class="grid lg:grid-cols-12 gap-12 items-center reveal">
+      <div class="lg:col-span-5 space-y-5">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#0d9488]">Real Transformations</span>
+        <h2 class="font-display text-4xl md:text-5xl font-extrabold text-slate-900 leading-tight">
+          Natural. Bright. <br />Unmistakably You.
+        </h2>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          Drag the divider to compare pre-treatment tone vs. post-session clarity after our enamel-safe laser whitening & smile polish protocol.
+        </p>
+        <div class="grid grid-cols-2 gap-4 pt-3">
+          <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm">
+            <p class="font-display text-3xl font-extrabold text-[#0d9488]">+6 Shades</p>
+            <p class="text-xs text-slate-500">Avg. Whitening Lift</p>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm">
+            <p class="font-display text-3xl font-extrabold text-slate-900">45 Mins</p>
+            <p class="text-xs text-slate-500">Zero Sensitivity</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <div id="baContainer" class="ba-container h-[360px] md:h-[440px] rounded-3xl border border-slate-200 bg-white shadow-2xl">
+          <!-- BEFORE IMAGE -->
+          <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80"
+               alt="Before Whitening" class="w-full h-full object-cover grayscale-[45%] sepia-[40%] brightness-75 contrast-90" />
+          <span class="absolute top-4 left-4 bg-slate-900/85 backdrop-blur text-white text-xs font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full z-10">Before</span>
+
+          <!-- AFTER IMAGE -->
+          <div id="baAfter" class="ba-after" style="clip-path: inset(0 0 0 50%);">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1200&q=80"
+                 alt="After Whitening" class="w-full h-full object-cover brightness-110 contrast-105 saturate-110" />
+            <span class="absolute top-4 right-4 bg-[#0d9488] text-white text-xs font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full z-10">After Session</span>
+          </div>
+
+          <div id="baHandle" class="ba-handle" style="left: 50%;">
+            <div class="ba-knob">↔</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE TREATMENTS FILTER -->
+  <section id="treatments" class="py-24 bg-white border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-5 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#0d9488]">Transparent Pricing</span>
+          <h2 class="font-display text-4xl md:text-5xl font-extrabold text-slate-900 mt-1 leading-none">Our Treatments</h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterTreatments('all', this)" class="cls-btn bg-[#0d9488] text-white text-xs font-extrabold uppercase tracking-wider px-4 py-2 rounded-full transition">All</button>
+          <button onclick="filterTreatments('cosmetic', this)" class="cls-btn bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full hover:bg-teal-50 hover:text-[#0d9488] transition">Cosmetic</button>
+          <button onclick="filterTreatments('general', this)" class="cls-btn bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full hover:bg-teal-50 hover:text-[#0d9488] transition">General</button>
+          <button onclick="filterTreatments('ortho', this)" class="cls-btn bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full hover:bg-teal-50 hover:text-[#0d9488] transition">Aligners</button>
+        </div>
+      </div>
+
+      <div id="treatmentGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="treatment-card bg-[#f4f8fb] border border-slate-200 rounded-2xl p-5 flex items-center justify-between" data-cat="general">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#0d9488]">General</span>
+            <h3 class="font-display text-lg font-bold text-slate-900">Scaling & Polishing</h3>
+            <p class="text-xs text-slate-500">Ultrasonic stain removal · 30 mins</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-[#0d9488]">₹999</span>
+        </div>
+
+        <div class="treatment-card bg-[#f4f8fb] border border-slate-200 rounded-2xl p-5 flex items-center justify-between" data-cat="cosmetic">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-sky-600">Cosmetic</span>
+            <h3 class="font-display text-lg font-bold text-slate-900">Laser Teeth Whitening</h3>
+            <p class="text-xs text-slate-500">Enamel-safe · up to 6 shades lighter</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-[#0d9488]">₹6,999</span>
+        </div>
+
+        <div class="treatment-card bg-[#f4f8fb] border border-slate-200 rounded-2xl p-5 flex items-center justify-between" data-cat="ortho">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-indigo-600">Aligners</span>
+            <h3 class="font-display text-lg font-bold text-slate-900">Invisible Clear Aligners</h3>
+            <p class="text-xs text-slate-500">3D mapped · 0% EMI available</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-[#0d9488]">₹45k+</span>
+        </div>
+
+        <div class="treatment-card bg-[#f4f8fb] border border-slate-200 rounded-2xl p-5 flex items-center justify-between" data-cat="general">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#0d9488]">General</span>
+            <h3 class="font-display text-lg font-bold text-slate-900">Single-Sitting RCT</h3>
+            <p class="text-xs text-slate-500">Painless rotary endodontics</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-[#0d9488]">₹3,499</span>
+        </div>
+
+        <div class="treatment-card bg-[#f4f8fb] border border-slate-200 rounded-2xl p-5 flex items-center justify-between" data-cat="cosmetic">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-sky-600">Cosmetic</span>
+            <h3 class="font-display text-lg font-bold text-slate-900">Porcelain Veneers</h3>
+            <p class="text-xs text-slate-500">Custom shade-matched smile design</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-[#0d9488]">₹8,500</span>
+        </div>
+
+        <div class="treatment-card bg-[#f4f8fb] border border-slate-200 rounded-2xl p-5 flex items-center justify-between" data-cat="general">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#0d9488]">General</span>
+            <h3 class="font-display text-lg font-bold text-slate-900">Wisdom Tooth Removal</h3>
+            <p class="text-xs text-slate-500">Atraumatic gentle extraction</p>
+          </div>
+          <span class="text-sm font-extrabold bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-[#0d9488]">₹2,500</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIALIST DOCTORS -->
+  <section id="doctors" class="py-24 max-w-7xl mx-auto px-5 reveal">
+    <div class="text-center mb-12">
+      <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#0d9488]">MDS Specialists</span>
+      <h2 class="font-display text-4xl md:text-5xl font-extrabold text-slate-900 mt-1">Meet Your Dentists</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="group bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:border-[#0d9488]/60 transition">
+        <div class="h-80 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80"
+               alt="Dr. Siddharth Verma" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-6">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-[#0d9488]">Founder & Implantologist</span>
+          <h3 class="font-display text-2xl font-bold text-slate-900 mt-1">Dr. Siddharth Verma</h3>
+          <p class="text-xs text-slate-500 mt-2">MDS Prosthodontics · 12+ yrs in Swiss implants & full-mouth rehab.</p>
+        </div>
+      </div>
+
+      <div class="group bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:border-[#0d9488]/60 transition">
+        <div class="h-80 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80"
+               alt="Dr. Meera Nair" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-6">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-[#0d9488]">Lead Orthodontist</span>
+          <h3 class="font-display text-2xl font-bold text-slate-900 mt-1">Dr. Meera Nair</h3>
+          <p class="text-xs text-slate-500 mt-2">MDS Orthodontics · Certified Platinum Invisalign & aligner specialist.</p>
+        </div>
+      </div>
+
+      <div class="group bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm hover:border-[#0d9488]/60 transition">
+        <div class="h-80 overflow-hidden">
+          <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=800&q=80"
+               alt="Dr. Arjun Malhotra" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500" />
+        </div>
+        <div class="p-6">
+          <span class="text-[10px] font-bold uppercase tracking-widest text-[#0d9488]">Endodontist & Cosmetic</span>
+          <h3 class="font-display text-2xl font-bold text-slate-900 mt-1">Dr. Arjun Malhotra</h3>
+          <p class="text-xs text-slate-500 mt-2">MDS Endodontics · Expert in single-sitting pain-free root canals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D TILT CARE PACKAGES -->
+  <section id="packages" class="py-16 max-w-6xl mx-auto px-5 reveal">
+    <div class="text-center mb-10">
+      <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#0d9488]">Preventive & Cosmetic Plans</span>
+      <h2 class="font-display text-4xl md:text-5xl font-extrabold text-slate-900 mt-1">Simple, Honest Pricing</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="tilt-card bg-white border border-slate-200 rounded-3xl p-8 shadow-sm">
+        <div class="tilt-inner">
+          <h3 class="font-display text-xl font-bold text-slate-900 mb-2">Annual Care Plan</h3>
+          <p class="font-display text-5xl font-extrabold text-slate-900 mb-1">₹1,999</p>
+          <p class="text-xs text-slate-500 mb-6">per year · individual</p>
+          <ul class="text-sm text-slate-600 space-y-3 mb-8">
+            <li>✓ 2 ultrasonic scaling & polish visits</li>
+            <li>✓ Unlimited dental checkups & X-rays</li>
+            <li>✓ 15% off all restorative procedures</li>
+          </ul>
+          <a href="#book" class="block text-center border border-slate-300 text-slate-900 py-3.5 rounded-full text-xs font-extrabold uppercase tracking-wider hover:bg-slate-50 transition">Book This Plan</a>
+        </div>
+      </div>
+
+      <div class="tilt-card bg-white border-2 border-[#0d9488] rounded-3xl p-8 relative glow-teal">
+        <span class="absolute -top-3.5 right-6 bg-[#0d9488] text-white text-[10px] font-extrabold uppercase tracking-widest px-3.5 py-1 rounded-full">Most Popular</span>
+        <div class="tilt-inner">
+          <h3 class="font-display text-xl font-bold text-slate-900 mb-2">Bridal / Smile Glow</h3>
+          <p class="font-display text-5xl font-extrabold text-[#0d9488] mb-1">₹7,499</p>
+          <p class="text-xs text-slate-500 mb-6">complete 1-day makeover</p>
+          <ul class="text-sm text-slate-600 space-y-3 mb-8">
+            <li>✓ Deep scaling & stain air-polishing</li>
+            <li>✓ Laser teeth whitening (6 shades)</li>
+            <li>✓ Free take-home desensitizing gel</li>
+          </ul>
+          <a href="#book" class="block text-center bg-[#0d9488] text-white py-3.5 rounded-full text-xs font-extrabold uppercase tracking-wider hover:bg-[#0f766e] transition">Reserve Makeover</a>
+        </div>
+      </div>
+
+      <div class="tilt-card bg-white border border-slate-200 rounded-3xl p-8 shadow-sm">
+        <div class="tilt-inner">
+          <h3 class="font-display text-xl font-bold text-slate-900 mb-2">Clear Aligner EMI</h3>
+          <p class="font-display text-5xl font-extrabold text-slate-900 mb-1">₹3,750</p>
+          <p class="text-xs text-slate-500 mb-6">per month · 0% interest (12 mo)</p>
+          <ul class="text-sm text-slate-600 space-y-3 mb-8">
+            <li>✓ Free 3D digital scan & preview</li>
+            <li>✓ Custom medical-grade invisible trays</li>
+            <li>✓ Free retainers after completion</li>
+          </ul>
+          <a href="#book" class="block text-center border border-slate-300 text-slate-900 py-3.5 rounded-full text-xs font-extrabold uppercase tracking-wider hover:bg-slate-50 transition">Book 3D Scan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPOINTMENT BOOKING FORM + LIVE SLOT PICKER -->
+  <section id="book" class="py-20 px-5 bg-grid">
+    <div class="max-w-xl mx-auto bg-white border-2 border-[#0d9488]/30 rounded-3xl p-8 md:p-10 shadow-2xl">
+      <div class="text-center mb-7">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#0d9488]">Priority Appointment</span>
+        <h2 class="font-display text-3xl md:text-4xl font-extrabold text-slate-900 mt-1">Claim Free Consultation</h2>
+        <p class="text-slate-500 text-sm mt-2">Pick a live slot to generate your digital clinic pass and waive the ₹500 checkup fee.</p>
+      </div>
+
+      <form id="bookForm" action="https://formspree.io/f/maejdzeq" method="POST" class="space-y-4">
+        <input id="leadName" type="text" name="name" placeholder="Patient Full Name" required
+          class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3.5 text-slate-900 focus:outline-none focus:border-[#0d9488]" />
+
+        <input id="leadPhone" type="tel" name="phone" placeholder="WhatsApp Number" required
+          class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3.5 text-slate-900 focus:outline-none focus:border-[#0d9488]" />
+
+        <select id="leadService" name="service"
+          class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3.5 text-slate-700 focus:outline-none focus:border-[#0d9488]">
+          <option value="Free Checkup & Cleaning">Service: Free Checkup & Cleaning</option>
+          <option value="Laser Teeth Whitening">Service: Laser Teeth Whitening</option>
+          <option value="Invisible Clear Aligners">Service: Invisible Clear Aligners</option>
+          <option value="Tooth Pain / Root Canal">Service: Tooth Pain / Root Canal</option>
+        </select>
+
+        <!-- Live Slot Picker -->
+        <div>
+          <label class="block text-[11px] font-bold uppercase tracking-widest text-slate-500 mb-2">
+            Pick Your Preferred Slot
+          </label>
+          <div id="slotGroup" class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <button type="button" onclick="selectSlot(this, 'Tomorrow · 11:00 AM')"
+              class="slot-btn text-left bg-teal-50 border-2 border-[#0d9488] rounded-xl p-3 transition">
+              <p class="text-xs font-extrabold text-slate-900">11:00 AM</p>
+              <p class="text-[10px] text-[#0d9488] font-semibold">3 slots left</p>
+            </button>
+            <button type="button" onclick="selectSlot(this, 'Tomorrow · 4:00 PM')"
+              class="slot-btn text-left bg-slate-50 border border-slate-200 rounded-xl p-3 hover:border-[#0d9488]/60 transition">
+              <p class="text-xs font-extrabold text-slate-900">4:00 PM</p>
+              <p class="text-[10px] text-orange-500 font-semibold">2 slots left</p>
+            </button>
+            <button type="button" onclick="selectSlot(this, 'Tomorrow · 6:30 PM')"
+              class="slot-btn text-left bg-slate-50 border border-slate-200 rounded-xl p-3 hover:border-[#0d9488]/60 transition">
+              <p class="text-xs font-extrabold text-slate-900">6:30 PM</p>
+              <p class="text-[10px] text-slate-500 font-semibold">4 slots left</p>
+            </button>
+          </div>
+          <input type="hidden" id="leadSlot" name="slot" value="Tomorrow · 11:00 AM" />
+        </div>
+
+        <button id="submitBtn" type="submit"
+          class="w-full bg-[#0d9488] text-white font-extrabold uppercase tracking-wider py-4 rounded-xl hover:bg-[#0f766e] transition glow-teal">
+          Generate Appointment Pass →
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- DENTIST-RECOMMENDED ORAL CARE STORE -->
+  <section id="shop" class="py-24 max-w-7xl mx-auto px-5 reveal">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#0d9488]">Doctor-Approved Kit</span>
+        <h2 class="font-display text-4xl md:text-5xl font-extrabold text-slate-900 mt-1 leading-none">
+          Daily Oral Essentials
+        </h2>
+      </div>
+      <p class="text-slate-600 text-sm max-w-md">
+        Tap any product to see dentist notes, brand info, and order safely through our partner store.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div onclick="openProduct('brush')" class="cursor-pointer group bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-[#0d9488] transition shadow-sm">
+        <div>
+          <div class="h-52 overflow-hidden relative bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1559591937-e68fb3301500?auto=format&fit=crop&w=800&q=80"
+                 alt="Electric Toothbrush" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+            <span class="absolute top-3 left-3 bg-[#0d9488] text-white text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full">
+              Doctor Pick
+            </span>
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#0d9488]">Oral-B</span>
+            <h3 class="font-display text-lg font-bold text-slate-900 mt-0.5">Pro Sonic Electric Brush</h3>
+            <p class="font-display text-2xl font-extrabold text-slate-900 mt-1">₹2,499</p>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button type="button" class="w-full bg-slate-50 border border-slate-200 text-slate-900 font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl group-hover:bg-[#0d9488] group-hover:text-white group-hover:border-[#0d9488] transition">
+            View Details →
+          </button>
+        </div>
+      </div>
+
+      <div onclick="openProduct('flosser')" class="cursor-pointer group bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-[#0d9488] transition shadow-sm">
+        <div>
+          <div class="h-52 overflow-hidden relative bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=800&q=80"
+                 alt="Water Flosser" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#0d9488]">Oracura</span>
+            <h3 class="font-display text-lg font-bold text-slate-900 mt-0.5">Smart Water Flosser</h3>
+            <p class="font-display text-2xl font-extrabold text-slate-900 mt-1">₹2,199</p>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button type="button" class="w-full bg-slate-50 border border-slate-200 text-slate-900 font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl group-hover:bg-[#0d9488] group-hover:text-white group-hover:border-[#0d9488] transition">
+            View Details →
+          </button>
+        </div>
+      </div>
+
+      <div onclick="openProduct('serum')" class="cursor-pointer group bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-[#0d9488] transition shadow-sm">
+        <div>
+          <div class="h-52 overflow-hidden relative bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=800&q=80"
+                 alt="Enamel Whitening Serum" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#0d9488]">Perfora</span>
+            <h3 class="font-display text-lg font-bold text-slate-900 mt-0.5">Purple Whitening Serum</h3>
+            <p class="font-display text-2xl font-extrabold text-slate-900 mt-1">₹599</p>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button type="button" class="w-full bg-slate-50 border border-slate-200 text-slate-900 font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl group-hover:bg-[#0d9488] group-hover:text-white group-hover:border-[#0d9488] transition">
+            View Details →
+          </button>
+        </div>
+      </div>
+
+      <div onclick="openProduct('mouthwash')" class="cursor-pointer group bg-white border border-slate-200 rounded-3xl overflow-hidden flex flex-col justify-between hover:border-[#0d9488] transition shadow-sm">
+        <div>
+          <div class="h-52 overflow-hidden relative bg-slate-100">
+            <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80"
+                 alt="Alcohol-Free Mouthwash" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+          </div>
+          <div class="p-5">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-[#0d9488]">Colgate</span>
+            <h3 class="font-display text-lg font-bold text-slate-900 mt-0.5">Alcohol-Free Rinse (500ml)</h3>
+            <p class="font-display text-2xl font-extrabold text-slate-900 mt-1">₹299</p>
+          </div>
+        </div>
+        <div class="px-5 pb-5">
+          <button type="button" class="w-full bg-slate-50 border border-slate-200 text-slate-900 font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl group-hover:bg-[#0d9488] group-hover:text-white group-hover:border-[#0d9488] transition">
+            View Details →
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div id="productModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-4" onclick="if(event.target === this) closeProduct()">
+    <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl grid md:grid-cols-2 relative">
+      <button onclick="closeProduct()"
+        class="absolute top-4 right-5 z-10 bg-white/80 text-slate-900 hover:text-[#0d9488] w-9 h-9 rounded-full flex items-center justify-center text-xl shadow">
+        &times;
+      </button>
+
+      <div class="h-64 md:h-auto bg-slate-100">
+        <img id="pmImg" src="" alt="" class="w-full h-full object-cover" />
+      </div>
+
+      <div class="p-7 flex flex-col justify-between">
+        <div>
+          <span id="pmBrand" class="text-xs font-extrabold uppercase tracking-[0.2em] text-[#0d9488]"></span>
+          <h3 id="pmTitle" class="font-display text-2xl font-extrabold text-slate-900 leading-tight mt-1"></h3>
+          <p id="pmPrice" class="font-display text-3xl font-extrabold text-slate-900 mt-3"></p>
+          <p id="pmDesc" class="text-sm text-slate-600 mt-4 leading-relaxed"></p>
+        </div>
+
+        <div class="mt-6 space-y-2.5">
+          <a id="pmLink" href="#" target="_blank" rel="nofollow sponsored"
+             class="block text-center bg-[#0d9488] text-white font-extrabold text-xs uppercase tracking-wider py-3.5 rounded-xl hover:bg-[#0f766e] transition glow-teal">
+            Buy Now on Partner Store ↗
+          </a>
+          <button onclick="closeProduct()"
+             class="block w-full text-center border border-slate-200 text-slate-700 font-bold text-xs uppercase tracking-wider py-3 rounded-xl hover:bg-slate-50 transition">
+            Back to Shop
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE GOOGLE MAPS -->
+  <section id="location" class="max-w-7xl mx-auto px-5 py-20 reveal">
+    <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+      <div class="lg:col-span-5 bg-white border border-slate-200 rounded-3xl p-8 flex flex-col justify-between shadow-sm">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-[#0d9488]">Visit Us</span>
+          <h2 class="font-display text-3xl font-extrabold text-slate-900 mt-1 mb-3">Find AuraSmile Dental</h2>
+          <p class="text-sm text-slate-600 mb-6">
+            Alpha Commercial Belt, Near Pari Chowk<br />
+            Greater Noida, Uttar Pradesh 201308
+          </p>
+
+          <div class="grid grid-cols-2 gap-3 text-xs mb-6">
+            <div class="bg-[#f4f8fb] border border-slate-200 rounded-2xl p-4">
+              <p class="font-bold text-[#0d9488] mb-1">Free Parking</p>
+              <p class="text-slate-600">Easy ground-floor access & parking.</p>
+            </div>
+            <div class="bg-[#f4f8fb] border border-slate-200 rounded-2xl p-4">
+              <p class="font-bold text-[#0d9488] mb-1">Open Sundays</p>
+              <p class="text-slate-600">9:30 AM – 8:30 PM all 7 days.</p>
+            </div>
+            <div class="bg-[#f4f8fb] border border-slate-200 rounded-2xl p-4">
+              <p class="font-bold text-[#0d9488] mb-1">0% EMI Desk</p>
+              <p class="text-slate-600">Instant paperless approvals.</p>
+            </div>
+            <div class="bg-[#f4f8fb] border border-slate-200 rounded-2xl p-4">
+              <p class="font-bold text-[#0d9488] mb-1">Emergency Care</p>
+              <p class="text-slate-600">Same-day slots for acute tooth pain.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://maps.google.com/?q=Pari+Chowk+Greater+Noida" target="_blank"
+           class="block text-center bg-[#0d9488] text-white font-extrabold text-xs uppercase tracking-wider py-4 rounded-xl hover:bg-[#0f766e] transition">
+          Open Directions in Google Maps ↗
+        </a>
+      </div>
+
+      <div class="lg:col-span-7 rounded-3xl overflow-hidden border border-slate-200 min-h-[360px] shadow-lg">
+        <iframe
+          title="AuraSmile Dental Studio Greater Noida Location"
+          src="https://maps.google.com/maps?q=Pari+Chowk+Greater+Noida&t=&z=14&ie=UTF8&iwloc=&output=embed"
+          class="w-full h-full min-h-[360px] border-0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIORITY APPOINTMENT PASS MODAL -->
+  <div id="vipModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-5">
+    <div class="bg-white border-2 border-[#0d9488] rounded-3xl max-w-md w-full p-8 text-center glow-teal relative">
+      <button onclick="document.getElementById('vipModal').classList.add('hidden')"
+        class="absolute top-4 right-5 text-slate-400 hover:text-slate-900 text-2xl">&times;</button>
+
+      <span class="inline-block text-[10px] font-extrabold uppercase tracking-[0.2em] bg-teal-50 text-[#0d9488] px-3.5 py-1 rounded-full mb-4">
+        Confirmed Appointment
+      </span>
+      <h3 class="font-display text-3xl font-extrabold text-slate-900 leading-none">Free Consultation Pass</h3>
+      <p class="text-slate-500 text-xs uppercase tracking-widest mt-1 mb-6">AuraSmile Dental · Greater Noida</p>
+
+      <div class="bg-[#f4f8fb] border border-slate-200 rounded-2xl p-5 mb-6 text-left space-y-3">
+        <div>
+          <p class="text-[10px] uppercase tracking-widest text-slate-500">Patient Name</p>
+          <p id="passName" class="font-display text-2xl font-extrabold text-[#0d9488]"></p>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <p class="text-[10px] uppercase tracking-widest text-slate-500">Service</p>
+            <p id="passService" class="text-xs text-slate-900 font-semibold"></p>
+          </div>
+          <div>
+            <p class="text-[10px] uppercase tracking-widest text-slate-500">Booked Slot</p>
+            <p id="passSlot" class="text-xs text-[#0d9488] font-semibold"></p>
+          </div>
+        </div>
+        <div class="border-t border-slate-200 pt-3 flex items-center justify-between">
+          <div>
+            <p class="text-[10px] uppercase tracking-widest text-slate-500">Pass ID</p>
+            <p id="passCode" class="font-mono text-sm text-slate-900 font-bold tracking-widest"></p>
+          </div>
+          <span class="text-[10px] font-bold bg-[#0d9488] text-white px-2.5 py-1 rounded">VERIFIED</span>
+        </div>
+      </div>
+
+      <a id="waConfirmLink" href="#" target="_blank"
+        class="block w-full bg-[#25D366] text-white font-extrabold uppercase tracking-wider text-xs py-4 rounded-xl hover:opacity-90 transition">
+        Send Pass to Clinic on WhatsApp →
+      </a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-200 bg-white py-10 px-5">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p class="font-display text-2xl font-extrabold text-slate-900">Aura<span class="text-[#0d9488]">Smile</span></p>
+      <p>Alpha Commercial Belt, Greater Noida · Open Daily 9:30 AM – 8:30 PM</p>
+      <p>© 2026 AuraSmile Dental Studio. Demo by LeadMint Studio.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Thumb-Bar -->
+  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-xl border-t border-slate-200 px-4 py-3 grid grid-cols-2 gap-3">
+    <a href="tel:+919999999999"
+       class="border border-slate-300 text-slate-900 font-extrabold text-xs uppercase tracking-wider py-3 rounded-full text-center">
+      Call Clinic
+    </a>
+    <a href="#book"
+       class="bg-[#0d9488] text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-full text-center glow-teal">
+      Book Visit
+    </a>
+  </div>
+
+  <!-- Desktop Floating WhatsApp Button -->
+  <a href="https://wa.me/919999999999?text=Hi!%20I'd%20like%20to%20book%20a%20free%20dental%20consultation%20at%20AuraSmile."
+     target="_blank"
+     class="hidden md:flex fixed bottom-6 right-6 z-40 bg-[#25D366] text-white font-extrabold text-xs uppercase tracking-wider px-5 py-3.5 rounded-full shadow-2xl hover:scale-105 transition">
+    WhatsApp Us
+  </a>
+
+  <!-- AI DENTAL DESK BUTTON -->
+  <button id="conciergeBtn" onclick="toggleConcierge()"
+    class="fixed bottom-20 md:bottom-6 left-5 z-50 bg-[#0d9488] text-white font-extrabold text-xs uppercase tracking-wider px-5 py-3.5 rounded-full shadow-2xl glow-teal flex items-center gap-2 hover:scale-105 transition">
+    <span class="w-2.5 h-2.5 rounded-full bg-[#99f6e4] animate-pulse"></span>
+    AI Dental Desk
+  </button>
+
+  <!-- AI DENTAL DESK BOX -->
+  <div id="conciergeBox"
+    class="hidden fixed bottom-24 md:bottom-20 left-5 right-5 sm:right-auto sm:w-[380px] z-50 bg-white border border-teal-200 rounded-3xl shadow-2xl overflow-hidden flex flex-col max-h-[75vh]">
+    <div class="bg-[#0d9488] px-5 py-4 flex items-center justify-between text-white">
+      <div>
+        <p class="font-display text-lg font-extrabold leading-none">AuraSmile Desk</p>
+        <p class="text-[10px] text-teal-100 uppercase tracking-widest mt-0.5">Instant Triage · Booking</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <button onclick="resetConcierge()" title="Restart" class="text-xs text-teal-100 hover:text-white px-2 py-1 rounded border border-white/25">Reset</button>
+        <button onclick="toggleConcierge()" class="text-white hover:opacity-80 text-2xl leading-none">&times;</button>
+      </div>
+    </div>
+    <div id="chatLog" class="p-4 space-y-3 overflow-y-auto flex-1 text-sm bg-[#f4f8fb]"></div>
+    <div id="chatControls" class="p-4 bg-white border-t border-slate-200 space-y-2"></div>
+  </div>
+
+  <script>
+    // 1. Scroll Reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // 2. Hero Counters
+    document.querySelectorAll('.counter').forEach(counter => {
+      const target = +counter.getAttribute('data-target');
+      let count = 0;
+      const step = Math.ceil(target / 40);
+      const timer = setInterval(() => {
+        count += step;
+        if (count >= target) { counter.textContent = target + '+'; clearInterval(timer); }
+        else { counter.textContent = count; }
+      }, 30);
+    });
+
+    // 3. Before/After Slider
+    const baContainer = document.getElementById('baContainer');
+    const baAfter = document.getElementById('baAfter');
+    const baHandle = document.getElementById('baHandle');
+    let isDragging = false;
+    function updateSlider(clientX) {
+      const rect = baContainer.getBoundingClientRect();
+      let percent = ((clientX - rect.left) / rect.width) * 100;
+      percent = Math.max(0, Math.min(100, percent));
+      baAfter.style.clipPath = `inset(0 0 0 ${percent}%)`;
+      baHandle.style.left = `${percent}%`;
+    }
+    baContainer.addEventListener('mousedown', (e) => { isDragging = true; updateSlider(e.clientX); });
+    window.addEventListener('mouseup', () => isDragging = false);
+    window.addEventListener('mousemove', (e) => { if (isDragging) updateSlider(e.clientX); });
+    baContainer.addEventListener('touchstart', (e) => { isDragging = true; updateSlider(e.touches[0].clientX); });
+    window.addEventListener('touchend', () => isDragging = false);
+    window.addEventListener('touchmove', (e) => { if (isDragging) updateSlider(e.touches[0].clientX); });
+
+    // 4. Treatment Filter
+    function filterTreatments(category, btn) {
+      document.querySelectorAll('.cls-btn').forEach(b => {
+        b.className = 'cls-btn bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-full hover:bg-teal-50 hover:text-[#0d9488] transition';
+      });
+      btn.className = 'cls-btn bg-[#0d9488] text-white text-xs font-extrabold uppercase tracking-wider px-4 py-2 rounded-full transition';
+      document.querySelectorAll('.treatment-card').forEach(card => {
+        card.style.display = (category === 'all' || card.dataset.cat === category) ? 'flex' : 'none';
+      });
+    }
+
+    // 5. 3D Tilt Cards
+    document.querySelectorAll('.tilt-card').forEach(card => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `perspective(1000px) rotateX(${-y * 8}deg) rotateY(${x * 8}deg)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0)';
+      });
+    });
+
+    // 6. Live Slot Picker
+    function selectSlot(btn, slotText) {
+      document.querySelectorAll('.slot-btn').forEach(b => {
+        b.className = 'slot-btn text-left bg-slate-50 border border-slate-200 rounded-xl p-3 hover:border-[#0d9488]/60 transition';
+      });
+      btn.className = 'slot-btn text-left bg-teal-50 border-2 border-[#0d9488] rounded-xl p-3 transition';
+      document.getElementById('leadSlot').value = slotText;
+    }
+
+    // 7. Oral Care Product Modal
+    const products = {
+      brush: {
+        brand: 'Oral-B',
+        title: 'Pro Sonic Electric Brush',
+        price: '₹2,499',
+        img: 'https://images.unsplash.com/photo-1559591937-e68fb3301500?auto=format&fit=crop&w=900&q=80',
+        desc: 'Removes up to 100% more plaque than a manual brush with a built-in pressure sensor to protect delicate gums.',
+        link: 'https://www.amazon.in/s?k=oral+b+electric+toothbrush'
+      },
+      flosser: {
+        brand: 'Oracura',
+        title: 'Smart Cordless Water Flosser',
+        price: '₹2,199',
+        img: 'https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=900&q=80',
+        desc: 'Ideal for aligners, braces, and tight gaps. Cleans deep along the gumline using gentle micro-pulses.',
+        link: 'https://www.amazon.in/s?k=oracura+water+flosser'
+      },
+      serum: {
+        brand: 'Perfora',
+        title: 'Purple Whitening Serum (30ml)',
+        price: '₹599',
+        img: 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=900&q=80',
+        desc: 'Color-correcting peroxide-free formula that neutralizes yellow undertones safely between clinic whitening sessions.',
+        link: 'https://www.amazon.in/s?k=perfora+purple+whitening+serum'
+      },
+      mouthwash: {
+        brand: 'Colgate',
+        title: 'Alcohol-Free Fresh Rinse (500ml)',
+        price: '₹299',
+        img: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=900&q=80',
+        desc: 'Gentle zero-burn antimicrobial rinse recommended post-scaling for 12-hour fresh breath protection.',
+        link: 'https://www.amazon.in/s?k=colgate+alcohol+free+mouthwash'
+      }
+    };
+    function openProduct(id) {
+      const p = products[id];
+      if (!p) return;
+      document.getElementById('pmImg').src = p.img;
+      document.getElementById('pmImg').alt = p.title;
+      document.getElementById('pmBrand').textContent = p.brand;
+      document.getElementById('pmTitle').textContent = p.title;
+      document.getElementById('pmPrice').textContent = p.price;
+      document.getElementById('pmDesc').textContent = p.desc;
+      document.getElementById('pmLink').href = p.link;
+      document.getElementById('productModal').classList.remove('hidden');
+    }
+    function closeProduct() { document.getElementById('productModal').classList.add('hidden'); }
+
+    // 8. Form Submit -> Formspree + Priority Pass Modal
+    document.getElementById('bookForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      const name = document.getElementById('leadName').value.trim();
+      const phone = document.getElementById('leadPhone').value.trim();
+      const service = document.getElementById('leadService').value;
+      const slot = document.getElementById('leadSlot').value;
+
+      btn.textContent = 'Generating Pass...';
+      btn.disabled = true;
+
+      try {
+        await fetch(this.action, { method: 'POST', body: new FormData(this), headers: { 'Accept': 'application/json' } });
+      } catch (err) { console.log(err); }
+
+      const code = 'AS-' + Math.floor(1000 + Math.random() * 9000);
+      document.getElementById('passName').textContent = name;
+      document.getElementById('passService').textContent = service;
+      document.getElementById('passSlot').textContent = slot;
+      document.getElementById('passCode').textContent = code;
+
+      const msg = encodeURIComponent(`Hi AuraSmile! My free consultation pass is ${code} for ${name}. Slot: ${slot}. Service: ${service}. Phone: ${phone}`);
+      document.getElementById('waConfirmLink').href = `https://wa.me/919999999999?text=${msg}`;
+
+      document.getElementById('vipModal').classList.remove('hidden');
+      btn.textContent = 'Generate Appointment Pass →';
+      btn.disabled = false;
+      this.reset();
+    });
+
+    // 9. AI Dental Desk Widget
+    const state = { issue: '' };
+    function toggleConcierge() {
+      const box = document.getElementById('conciergeBox');
+      const isHidden = box.classList.contains('hidden');
+      box.classList.toggle('hidden');
+      if (isHidden && document.getElementById('chatLog').innerHTML.trim() === '') startConcierge();
+    }
+    function addBotMsg(html) {
+      const log = document.getElementById('chatLog');
+      log.innerHTML += `<div class="bg-white border border-slate-200 text-slate-800 rounded-2xl rounded-tl-sm px-4 py-3 leading-relaxed shadow-sm">${html}</div>`;
+      log.scrollTop = log.scrollHeight;
+    }
+    function addUserMsg(text) {
+      const log = document.getElementById('chatLog');
+      log.innerHTML += `<div class="bg-[#0d9488] text-white font-semibold rounded-2xl rounded-tr-sm px-4 py-2.5 ml-auto max-w-[85%] w-fit">${text}</div>`;
+      log.scrollTop = log.scrollHeight;
+    }
+    function resetConcierge() {
+      document.getElementById('chatLog').innerHTML = '';
+      startConcierge();
+    }
+    function startConcierge() {
+      addBotMsg("Hi! I'm the <strong>AuraSmile Dental Desk</strong>. What brings you in today?");
+      document.getElementById('chatControls').innerHTML = `
+        <button onclick="selectIssue('Tooth Pain / Emergency')" class="w-full bg-[#0d9488] text-white font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl hover:bg-[#0f766e] transition">Tooth Pain / Emergency</button>
+        <button onclick="selectIssue('Cleaning or Whitening')" class="w-full bg-slate-100 text-slate-800 font-bold text-xs uppercase tracking-wider py-3 rounded-xl hover:bg-teal-50 hover:text-[#0d9488] transition">Cleaning / Whitening</button>
+        <button onclick="selectIssue('Clear Aligners / Braces')" class="w-full bg-slate-100 text-slate-800 font-bold text-xs uppercase tracking-wider py-3 rounded-xl hover:bg-teal-50 hover:text-[#0d9488] transition">Clear Aligners / Smile</button>
+      `;
+    }
+    function selectIssue(issue) {
+      state.issue = issue;
+      addUserMsg(issue);
+      const waMsg = encodeURIComponent(`Hi AuraSmile Dental! I'd like to book a priority consultation for: ${issue}.`);
+      addBotMsg(`Got it! Our MDS specialist has slots open today. Tap below to confirm your <strong>free consultation</strong> on WhatsApp:`);
+      document.getElementById('chatControls').innerHTML = `
+        <a href="https://wa.me/919999999999?text=${waMsg}" target="_blank" class="block w-full text-center bg-[#25D366] text-white font-extrabold text-xs uppercase tracking-wider py-3.5 rounded-xl hover:opacity-90 transition">
+          Confirm Slot on WhatsApp →
+        </a>
+        <button onclick="resetConcierge()" class="w-full text-[11px] text-slate-500 hover:text-slate-900 pt-1">Start Over</button>
+      `;
+    }
+  </script>
+</body>
+</html>
